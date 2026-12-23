@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduTrack - Professional Attendance Management System
 
 [![PHP Version](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
@@ -108,3 +109,6 @@ All default accounts share the password: `password123`
 
 ## 📄 License
 This project is open-source and available under the [MIT License](LICENSE).
+=======
+# Attendance-Management-System
+>>>>>>> 28a9be6aba43a08c3b72bbd940703442e2ab34f0
