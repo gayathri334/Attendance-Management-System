@@ -1,0 +1,13 @@
+# Vendor dependencies
+/vendor/
+.env
+
+# Uploaded avatars
+/uploads/profiles/*
+!/uploads/profiles/default-avatar.png
+!/uploads/profiles/.htaccess
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+*.log
